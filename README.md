@@ -1,142 +1,88 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Amey Khodke — AI Engineering and Python Backend" width="100%"/>
+<img src="assets/banner.svg" alt="Amey Khodke, AI/ML Engineer, Data Scientist, Backend Developer" width="100%"/>
 
-# Engineering AI that works beyond the demo.
+<br/>
 
-**Applied AI · Agentic AI · LLM Systems · Python Backend**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amey-khodke/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ameykhodke430@gmail.com) ![Open to work](https://img.shields.io/badge/Open%20to%20Work-2EA44F?style=for-the-badge) ![Class of 2027](https://img.shields.io/badge/Class%20of-2027-6366F1?style=for-the-badge)
-
-[Featured Projects](#-featured-engineering-projects) · [Engineering Principles](#-how-i-engineer) · [Technical Stack](#-technical-stack) · [Experience](#-experience--recognition)
-
-</div>
-
----
-
-## 👋 Beyond the code
-
-> **Ship it. Measure it. Then trust it.**
-
-I'm Amey Khodke, a final-year Information Technology undergraduate at Sanjivani College of Engineering (CGPA: **8.9/10**), with internship experience at **Celebal Technologies** and **Godrej Infotech**.
-
-I build AI applications that connect intelligent models with reliable backend systems — from retrieval and reasoning to tool execution, validation and observability. I'm particularly interested in making AI systems useful, measurable and safe to operate.
-
-- **Building:** Agentic applications, MCP integrations, RAG pipelines and Python APIs.
-- **Exploring:** LangGraph, stateful agent orchestration and reliable multi-step workflows.
-- **Seeking:** Entry-level AI/ML, Applied AI, Generative AI, Agentic AI and Python Backend roles across India.
-
-## 📊 Engineering by the numbers
-
-<img src="assets/impact.svg" alt="Engineering impact and measured improvements" width="100%"/>
-
-<div align="center">
-
-| Retrieval accuracy | Retrieval latency | Academic CGPA | DSA practice |
-| :---: | :---: | :---: | :---: |
-| **65% → 85%** | **1.2s → 0.7s** | **8.9/10** | **174+ problems** |
-| CivicLens Top-3 | CivicLens average | B.Tech IT | Problem solving |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amey-khodke)\
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ameykhodke430@gmail.com)
+![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-Data%20Scientist%20%7C%20AI%2FML%20Engineer%20%7C%20SDE-2EA44F?style=for-the-badge)
+![Location](https://img.shields.io/badge/%F0%9F%93%8D%20Prefers-Mumbai%20%7C%20Bengaluru%20%7C%20Remote-0e75b6?style=for-the-badge)
 
 </div>
 
-*Retrieval figures are from project-level evaluations, not production-wide guarantees.*
+<br/>
+
+> ### *"Ship it. Measure it. Then trust it."*
+> I build AI systems that **check themselves**: LLM apps with safety layers, RAG pipelines with measured accuracy, and data products that people can act on. Final-year B.Tech IT at Sanjivani College of Engineering (CGPA 8.9), interned at **Celebal Technologies** and **Godrej Infotech**.
 
 ---
 
-## 🚀 Featured engineering projects
+## 📊 The Numbers I'm Proud Of
 
-### 01 · [Twiggy Genie](https://github.com/AmeyKhodke/twiggy_genie)
-**Agentic commerce assistant with MCP tools, preference memory and guardrails**
-
-```mermaid
-flowchart LR
-    A[User request] --> B[Intent interpretation]
-    B --> C[MCP tools]
-    C --> D[Commerce validation]
-    D --> E[Response or action]
-    M[Preference memory] -.-> B
-```
-
-- Connects natural-language commerce requests with MCP tool execution.
-- Enforces dietary, allergen, budget and restaurant availability constraints through commerce-service guardrails.
-- Uses preference memory to personalize suggestions and treats external tool content as untrusted data.
-
-`Python` · `FastMCP` · `Agentic AI` · `REST APIs` · `Postman`
-
-[Explore repository →](https://github.com/AmeyKhodke/twiggy_genie)
+<img src="assets/impact.svg" alt="Measured impact: 65% to 85% retrieval accuracy, 40% faster retrieval, 30% less debugging effort, 40% faster reporting" width="100%"/>
 
 ---
 
-### 02 · [MedAssist AI](https://github.com/AmeyKhodke/MedAssist_AI)
-**An LLM-powered pharmacy assistant that validates before executing**
+## 🧠 How I Build
 
-<img src="assets/pipeline.svg" alt="Extractor to Safety to Executor architecture" width="100%"/>
-
-Transforms natural-language medicine orders into validated database operations. The model interprets requests, while a separate safety layer checks actions before execution.
-
-- Gemini Vision prescription OCR and multilingual interaction.
-- Persistent cross-session memory, inventory management and KPI monitoring.
-- Langfuse tracing for visibility into LLM behavior, latency and errors.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite) ![Langfuse](https://img.shields.io/badge/Langfuse-222222?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-
-[Explore repository →](https://github.com/AmeyKhodke/MedAssist_AI)
+| | Principle | Where it shows up |
+|---|---|---|
+| 🛡️ | **Validate before you trust.** An LLM's output is a suggestion, not an instruction. | MedAssist AI puts a dedicated **Safety stage** between the model and the database |
+| 📏 | **Measure, don't guess.** If I can't measure it, I can't claim I improved it. | CivicLens AI: tuned retrieval, then re-measured accuracy and latency |
+| 🔨 | **Build it from scratch once.** Frameworks make sense after you've felt what they hide. | DocuMind RAG: a full RAG pipeline with no LangChain |
+| 🔍 | **Make systems observable.** You can't fix what you can't see. | Langfuse tracing of latency, token usage and errors; Pytest and Postman tests |
 
 ---
 
-### 03 · [CivicLens AI](https://github.com/AmeyKhodke/CIviclens_AI)
-**Retrieval-augmented intelligence for governance and policy documents**
+## 🚀 Featured Projects
 
-<img src="assets/rag-results.svg" alt="CivicLens retrieval evaluation: 65% to 85% accuracy and 1.2s to 0.7s latency" width="100%"/>
+### 💊 [MedAssist AI](https://github.com/AmeyKhodke/MedAssist_AI): an LLM pharmacy assistant that doesn't trust the LLM
 
-- Document intelligence, semantic search and meeting summarization.
-- Tuned chunking and embeddings to improve Top-3 retrieval accuracy by 20 percentage points in project evaluations.
-- Async FastAPI endpoints and role-based access controls.
+<img src="assets/pipeline.svg" alt="MedAssist AI pipeline: Extractor to Safety to Executor" width="100%"/>
 
-`Python` · `FastAPI` · `FAISS` · `ChromaDB` · `Whisper` · `LLMs`
+Free-text medicine orders become **validated** database actions. Also: Gemini Vision prescription OCR, Hindi / Tamil / Marathi support, an admin dashboard with KPI monitoring and refill prediction, and persistent cross-session memory.
 
-[Explore repository →](https://github.com/AmeyKhodke/CIviclens_AI)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini%20Vision-4285F4?style=flat-square) ![Langfuse](https://img.shields.io/badge/Langfuse-000000?style=flat-square) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
----
+<br/>
+
+### 🏛️ [CivicLens AI](https://github.com/AmeyKhodke/CIviclens_AI): a RAG copilot for public leaders
+
+<img src="assets/rag-results.svg" alt="CivicLens AI: accuracy 65% to 85%, latency 1.2s to 0.7s" width="100%"/>
+
+Document intelligence, semantic search and meeting summaries over large policy documents, with async FastAPI endpoints for concurrent requests and agentic retrieval workflows.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square) ![Llama](https://img.shields.io/badge/Llama-0467DF?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 04 · [DocuMind RAG](https://github.com/AmeyKhodke/DocuMind_RAG)
-**Understanding retrieval from first principles**
+### 📄 [DocuMind RAG](https://github.com/AmeyKhodke/DocuMind_RAG)
+**A document Q&A pipeline with no LangChain**
 
-- Custom RAG pipeline without LangChain
-- Page-aware chunking and source metadata
-- Retry logic and extractive compression
-- Multilingual document Q&A
+- 📑 Page-aware chunking
+- 🔄 Retry logic on LLM calls
+- 🗜️ Extractive compression for summaries and key points
+- 🌐 Multilingual Q&A: English, Hindi, Marathi
 
-`Python` · `SentenceTransformers` · `ChromaDB` · `Streamlit`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-### 05 · [Smart Grid Analytics](https://github.com/AmeyKhodke/Celebal_Excellence_Internship_Data_Science)
-**Turning energy data into actionable decisions**
+### ⚡ [Smart-Grid Energy System](https://github.com/AmeyKhodke/Celebal_Excellence_Internship_Data_Science)
+**Forecasting and tariff optimization from smart-meter data**
 
-- Time-series feature engineering
-- K-Means consumer segmentation
-- LightGBM and Random Forest forecasting
-- Time-of-use tariff simulation
+- 🔧 ETL with lag, rolling-window and HDD/CDD features
+- 👥 K-Means: 4 consumer behavior archetypes
+- 📈 LightGBM / Random Forest 7-day demand forecaster
+- 💰 Streamlit Time-of-Use tariff and peak-load simulator
 
-`Python` · `Pandas` · `LightGBM` · `Streamlit`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 06 · Human Activity Recognition
-**Deep learning for video understanding**
-
-CNN + LSTM architecture using UCF50, with OpenCV-based video inference and comparison against ConvLSTM2D.
-
-`TensorFlow` · `Keras` · `OpenCV` · `Computer Vision`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-02A74F?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 </td>
 </tr>
@@ -144,87 +90,66 @@ CNN + LSTM architecture using UCF50, with OpenCV-based video inference and compa
 
 ---
 
-## 🧠 How I engineer
-
-| Principle | Engineering practice | Example |
-| :--- | :--- | :--- |
-| 🛡️ **Trust through validation** | Separate model reasoning from action authorization. | MedAssist safety layer; Twiggy commerce guardrails |
-| 📏 **Measure before optimizing** | Compare retrieval quality and latency against a baseline. | CivicLens retrieval evaluation |
-| 🔨 **Understand the fundamentals** | Build core components before relying on abstractions. | DocuMind custom RAG |
-| 🔍 **Design for debugging** | Trace model calls and test API boundaries. | Langfuse, Pytest, Postman |
-| 🔌 **Keep interfaces explicit** | Separate tool contracts, business logic and persistence. | MCP integrations and FastAPI services |
+## ❓ Questions I Enjoy Answering
 
 <details>
-<summary><b>Why separate LLM reasoning from execution?</b></summary>
-
-A model can generate plausible but incorrect instructions. I prefer an explicit validation boundary that checks business constraints before allowing an operation to proceed. This also makes the system easier to test and debug.
+<summary><b>Why put a Safety stage between an LLM and a database?</b></summary>
+<br/>
+Because a model can produce plausible but wrong output, and in a pharmacy workflow a wrong write is costly. In MedAssist, the Extractor interprets the order, the Safety stage validates it, and only then does the Executor act. The model never gets direct write access.
 </details>
 
 <details>
-<summary><b>Why build RAG without a framework?</b></summary>
-
-Implementing chunking, embeddings, vector search and context assembly directly helped me understand where retrieval failures originate and what frameworks abstract away.
+<summary><b>How did you improve CivicLens retrieval?</b></summary>
+<br/>
+By treating chunking and embedding choice as things to measure. I tuned FAISS index chunking and the embedding model, then re-ran governance document queries. Top-3 accuracy moved from ~65% to ~85%, and average latency from ~1.2s to ~0.7s.
 </details>
 
 <details>
-<summary><b>What makes an AI agent reliable?</b></summary>
-
-Explicit tool contracts, constrained execution, validation of external data, appropriate memory and observable failures. A successful demo is only the starting point.
+<summary><b>Why build DocuMind without LangChain?</b></summary>
+<br/>
+To understand what the frameworks hide: chunking, retries and compression. Writing page-aware chunking and extractive compression myself made me far better at debugging retrieval problems later.
 </details>
 
 ---
 
-## 🛠️ Technical stack
+## 🛠️ Toolbox
 
 <div align="center">
 
-**Languages & Backend**
-
-<img src="https://skillicons.dev/icons?i=py,java,cpp,js,fastapi,flask,nodejs,express&perline=8" alt="Languages and backend"/>
-
-**Machine Learning & Data**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,postgres,mysql,mongodb,sqlite&perline=8" alt="Machine learning and databases"/>
-
-**Frontend & Engineering Tools**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,firebase,docker,git,github,linux,postman&perline=9" alt="Frontend and engineering tools"/>
+<img src="https://skillicons.dev/icons?i=py,java,cpp,js,ts,fastapi,flask,nodejs,express,react,nextjs,tailwind&perline=12" alt="Languages and web"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pandas,opencv,postgres,mysql,mongodb,sqlite,firebase&perline=12" alt="AI and data"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,aws,gcp,git,github,linux,postman&perline=12" alt="Tools and cloud"/>
 
 </div>
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Generative & Agentic AI** | LLMs, RAG, MCP, FastMCP, prompt engineering, tool calling, FAISS, ChromaDB, Langfuse |
-| **ML & Computer Vision** | PyTorch, TensorFlow, scikit-learn, LightGBM, CNNs, LSTMs, OpenCV |
-| **Backend Engineering** | Python, FastAPI, Flask, REST APIs, SQL, PostgreSQL, SQLite, JWT, RBAC |
-| **Data Engineering & Analytics** | Pandas, NumPy, feature engineering, forecasting, Power BI, Excel |
-| **Testing & Observability** | Pytest, Postman, Git, retrieval benchmarking, LLM tracing |
-| **Currently exploring** | LangGraph and stateful agent orchestration |
+**🧠 GenAI:** RAG · LLMs · Prompt Engineering · Transformers · NLP · Agentic AI · LlamaIndex · FAISS · ChromaDB · Langfuse
+**📊 Data & BI:** SQL · Pandas · LightGBM · K-Means · Time-Series Forecasting · Power BI · Tableau · Excel
+**🧪 Quality & Security:** Pytest · Postman · retrieval benchmarking · LLM security (CLLMSE)
 
 ---
 
-## 💼 Experience & recognition
+## 💼 Experience and Recognition
 
-| Organization | Role | Period |
-| :--- | :--- | :--- |
-| **Celebal Technologies** | Data Science Intern | Jun – Aug 2026 |
-| **Godrej Infotech** | Data Analytics, Cloud & AI Trainee | Jan – Feb 2026 |
-| **Sanjivani College of Engineering** | B.Tech Information Technology · CGPA 8.9 | Class of 2027 |
+```text
+Jun 2026 – Aug 2026   Data Science Intern            Celebal Technologies
+Jan 2026 – Feb 2026   Data Analytics, Cloud & AI     Godrej Infotech
+2027 (expected)       B.Tech, Information Technology Sanjivani College of Engineering · CGPA 8.9
+```
 
-**Achievements & credentials**
-
-- National Finalist — India Innovates Hackathon (Top 1000 of 4000+ teams).
-- Fourth Place — Hackfusion 3.0, 36-hour hackathon; State Round Qualifier — Dipex 2025.
-- Certified LLM Security Expert (CLLMSE), Google Data Analytics Professional Certificate, Postman API Fundamentals Student Expert.
-- 174+ DSA problems solved; published *SwiftCafe: Canteen Food Service Automation* in IJIRSET.
+- 🥇 **National Finalist**, India Innovates Hackathon (Top 1000 of 4000+ teams)
+- 🥉 **4th Place**, Hackfusion 3.0 (36-hour hackathon) · State Round Qualifier, Dipex 2025
+- 🔐 Certified LLM Security Expert (CLLMSE) · Google Data Analytics Professional Certificate · Machine Learning using Python · Postman API Fundamentals Student Expert
+- 🧩 200+ DSA problems solved · 📝 Published: *SwiftCafe: Canteen Food Service Automation* (IJIRSET)
 
 ---
 
-## 📈 GitHub activity
+## 📈 Activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=AmeyKhodke&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AmeyKhodke&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
 
 </div>
 
@@ -232,12 +157,11 @@ Explicit tool contracts, constrained execution, validation of external data, app
 
 <div align="center">
 
-## 🤝 Let's build something meaningful.
+### 🤝 Building something with LLMs, retrieval or data? Let's talk.
 
-I'm open to **AI/ML Engineering · Applied AI · Generative AI · Agentic AI · Python Backend Engineering** opportunities across India, subject to academic commitments.
+I'm looking for **Data Scientist, AI/ML Engineer and Software Engineer** roles starting 2027.
 
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amey-khodke/) [![Get in touch](https://img.shields.io/badge/Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ameykhodke430@gmail.com)
-
-*Curiosity drives the experiments. Engineering makes them useful.*
+[![Email](https://img.shields.io/badge/ameykhodke430%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ameykhodke430@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amey-khodke)\
 
 </div>
