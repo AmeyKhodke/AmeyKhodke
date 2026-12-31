@@ -4,7 +4,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amey-khodke)\
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amey-khodke)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ameykhodke430@gmail.com)
 ![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-Data%20Scientist%20%7C%20AI%2FML%20Engineer%20%7C%20SDE-2EA44F?style=for-the-badge)
 ![Location](https://img.shields.io/badge/%F0%9F%93%8D%20Prefers-Mumbai%20%7C%20Bengaluru%20%7C%20Remote-0e75b6?style=for-the-badge)
@@ -149,7 +149,17 @@ Jan 2026 – Feb 2026   Data Analytics, Cloud & AI     Godrej Infotech
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AmeyKhodke&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
+<a href="https://github.com/AmeyKhodke#contribution-activity">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AmeyKhodke&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=0D1117&amp;area=true&amp;custom_title=Contribution%20Activity" alt="GitHub contribution activity over the last 31 days" width="100%"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/AmeyKhodke#contribution-activity">
+<img src="https://streak-stats.demolab.com/?user=AmeyKhodke&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117" alt="GitHub total contributions, current streak and longest streak" width="75%"/>
+</a>
+
+[View official GitHub contribution activity](https://github.com/AmeyKhodke#contribution-activity)
 
 </div>
 
@@ -162,6 +172,6 @@ Jan 2026 – Feb 2026   Data Analytics, Cloud & AI     Godrej Infotech
 I'm looking for **Data Scientist, AI/ML Engineer and Software Engineer** roles starting 2027.
 
 [![Email](https://img.shields.io/badge/ameykhodke430%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ameykhodke430@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amey-khodke)\
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amey-khodke)
 
 </div>
